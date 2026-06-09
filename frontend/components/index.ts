@@ -1,1 +1,0 @@
-export { BuildingStructureDemo } from "./BuildingStructureDemo";
